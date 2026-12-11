@@ -370,8 +370,6 @@ def render(stdscr): # Render screen
   global mode
   global helpText
   
-  stdscr.clear() # Clear
-  
   ### Backgrounds ###
   
   for window in windows:
