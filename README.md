@@ -82,6 +82,12 @@ p: paint
 Press "x" to exit
 </pre>
 
+## Screen Shots / Recordings
+
+![Screencast_20261103_124219.gif](assets/Screencast_20261103_124219.gif)
+
+![Screenshot_20261006_155623.png](assets/Screenshot_20261006_155623.png)
+
 # File Structure
 
 <pre>

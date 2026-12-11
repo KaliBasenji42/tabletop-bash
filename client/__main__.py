@@ -518,9 +518,37 @@ def render(stdscr): # Render screen
   
   
   ### Table ###
+  '''
+  # Item
+  
+  for y in range(len(tableLook['objects'])):
+    
+    for x in range(len(tableLook['objects'][y])):
+      
+      color = tableLook['color'][y][x]
+      
+      stdscr.chgat(
+        y + tableWindow.y + 1, x + tableWindow.x + 1, 
+        1, curses.color_pair(color + 16)
+      ) # Set BG color
+      
+    
   
   # Color
   
+  for y in range(len(tableLook['color'])):
+    
+    for x in range(len(tableLook['color'][y])):
+      
+      color = tableLook['color'][y][x]
+      
+      stdscr.chgat(
+        y + tableWindow.y + 1, x + tableWindow.x + 1, 
+        1, curses.color_pair(color + 16)
+      ) # Set BG color
+      
+    
+  '''
   for y in range(len(tableLook['color'])):
     
     for x in range(len(tableLook['color'][y])):
